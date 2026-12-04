@@ -1,0 +1,25 @@
+p {
+   color: rgb(0, 96, 22);
+
+}
+
+body {
+background-color: rgba(144, 0, 0, 0.175);
+
+}
+
+h1 {
+   color: rgb(0, 0, 0);
+   background-color: rgb(137, 78, 0);
+   text-align: center;
+}
+
+img {
+    width: 40%;
+    height: auto;
+    border: solid 8px rgb(19, 87, 139);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50%;
+}
