@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Ziylan Auto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   
+    <div class="ust">
+        <h1>ZIYLAN <span>AUTO</span></h1>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="renault.html">Renault</a>
+        <a href="honda.html">Honda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="iletisim.html" class="aktif">İletişim</a>
+    </div>
+
+  
+    <div class="icerik">
+        <h2>Bize Ulaşın</h2>
+        <p><b>Adres:</b> Söğütözü, Söğütözü Cad., ÇANKAYA/ANKARA</p>
+        <p><b>Telefon:</b> 0 (555) 172 52 00</p>
+        <p><b>Çalışma saatleri:</b> Pazartesi - Cumartesi, 09.00 - 18.00</p>
+
+        <h2>Test Sürüşü Formu</h2>
+        <form action="tesekkur.html" method="get">
+            <label for="isim">İsim</label>
+            <input type="text" id="isim" required>
+
+            <label for="soyad">Soyad</label>
+            <input type="text" id="soyad" required>
+
+            <label>İlgilendiğiniz marka</label>
+            <input type="radio" name="marka" id="renault">
+            <label class="secenek" for="renault">Renault</label>
+            <input type="radio" name="marka" id="honda">
+            <label class="secenek" for="honda">Honda</label>
+
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" rows="4"></textarea>
+
+            <input type="submit" value="Gönder">
+        </form>
+    </div>
+
+  
+    <div class="alt">
+        <p>Ziylan Auto &copy; 2026 - Aradığınız adres burası.</p>
+    </div>
+
+</body>
+</html>

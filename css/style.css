@@ -1,0 +1,168 @@
+
+body {
+    margin: 0;
+    background-color: rgb(242, 242, 242);
+    color: rgb(40, 40, 40);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+p, li {
+    line-height: 1.5;
+}
+
+h2 {
+    color: rgb(180, 0, 0);
+}
+
+
+.ust {
+    background-color: rgb(30, 30, 30);
+    padding: 15px;
+}
+
+h1 {
+    color: white;
+    margin-top: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 3px;
+}
+
+h1 span {
+    color: rgb(220, 30, 30);
+}
+
+.ust a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+
+.ust a:hover,
+.ust a.aktif {
+    background-color: rgb(180, 0, 0);
+}
+
+
+.icerik {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.kapak {
+    width: 100%;
+}
+
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+
+.kart {
+    display: inline-block;
+    vertical-align: top;
+    width: 28%;
+    margin: 8px;
+    padding: 10px;
+    border: solid 1px rgb(210, 210, 210);
+    border-radius: 10px;
+}
+
+.kart img {
+    width: 100%;
+}
+
+.buton,
+input[type="submit"] {
+    display: inline-block;
+    background-color: rgb(180, 0, 0);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: solid 1px rgb(200, 200, 200);
+    padding: 10px;
+}
+
+th {
+    background-color: rgb(30, 30, 30);
+    color: white;
+}
+
+
+.galeri-resim {
+    width: 45%;
+    margin: 8px;
+    border: solid 4px rgb(30, 30, 30);
+}
+
+
+form {
+    max-width: 400px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+.secenek {
+    display: inline;
+    margin-right: 15px;
+}
+
+input[type="text"],
+textarea {
+    width: 95%;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    display: block;
+    margin-top: 15px;
+}
+
+
+.alt {
+    background-color: rgb(30, 30, 30);
+    color: white;
+    padding: 5px;
+}
+
+
+@media (max-width: 600px) {
+    .kart,
+    .galeri-resim {
+        width: 90%;
+    }
+
+    th, td {
+        padding: 4px;
+        font-size: 13px;
+    }
+}
